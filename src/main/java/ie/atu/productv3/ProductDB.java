@@ -9,7 +9,7 @@ public class ProductDB {
     //We need all the book and software objects, but what kind of object do we return?
     //}
 
-    public static Product getPorduct(String productCode){
+    public static Product getProduct(String productCode){
     Software mySoftware = null;
     Product myProduct = null;
     Book myBook = null;
@@ -61,7 +61,6 @@ public class ProductDB {
             mySoftware.setVersion("Oracle 3.0");
         myProduct = mySoftware;
     }
-
         return myProduct;
     }
 }
