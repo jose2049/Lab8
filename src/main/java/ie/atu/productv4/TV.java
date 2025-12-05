@@ -85,5 +85,4 @@ public class TV extends Product {
     public String toString() {
         return Description + " by " + Manufacturer + "SONY";
     }
-
 }
