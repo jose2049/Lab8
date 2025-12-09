@@ -1,7 +1,5 @@
 package ie.atu.productv3;
 
-import ie.atu.productv4.TV;
-
 public class ProductDB {
 
     //  public static Book or Software getProduct(String productCode) {

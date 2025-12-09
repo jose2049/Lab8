@@ -1,9 +1,5 @@
 package ie.atu.productv4;
 
-import ie.atu.productv3.Book;
-import ie.atu.productv3.Product;
-import ie.atu.productv3.Software;
-
 public class ProductDB {
 
     //  public static Book or Software getProduct(String productCode) {
@@ -14,13 +10,13 @@ public class ProductDB {
     //}
 
     public static Product getProduct(String productCode){
-        ie.atu.productv3.Software mySoftware = null;
+        Software mySoftware = null;
         Product myProduct = null;
-        ie.atu.productv3.Book myBook = null;
+        Book myBook = null;
         Music myMusic = null;
         TV myTV = null;
         if (productCode.equalsIgnoreCase("java")) {
-            myBook = new ie.atu.productv3.Book();
+            myBook = new Book();
             myBook.setCode(productCode);
             myBook.setDescription("ATU Java Programming");
             myBook.setPrice(57.50);
@@ -28,7 +24,7 @@ public class ProductDB {
             myProduct = myBook;
         }
         else if (productCode.equalsIgnoreCase("jsp")) {
-            myBook = new ie.atu.productv3.Book();
+            myBook = new Book();
             myBook.setCode(productCode);
             myBook.setDescription("Java Servlets and JSP");
             myBook.setPrice(57.50);
@@ -44,7 +40,7 @@ public class ProductDB {
             myProduct = myBook;
         }
         else if (productCode.equalsIgnoreCase("studios")) {
-            mySoftware = new ie.atu.productv3.Software();
+            mySoftware = new ie.atu.productv4.Software();
             mySoftware.setCode(productCode);
             mySoftware.setDescription("Visual Studios");
             mySoftware.setPrice(57.50);
@@ -52,7 +48,7 @@ public class ProductDB {
             myProduct = mySoftware;
         }
         else if (productCode.equalsIgnoreCase("eclipse")) {
-            mySoftware = new ie.atu.productv3.Software();
+            mySoftware = new ie.atu.productv4.Software();
             mySoftware.setCode(productCode);
             mySoftware.setDescription("Build Java apps");
             mySoftware.setPrice(57.50);
@@ -71,6 +67,8 @@ public class ProductDB {
            myMusic = new Music();
            myMusic.setCode(productCode);
            myMusic.setDescription("Wish you were there");
+           myMusic.setArtist("Pink Floyd");
+           myMusic.setLabel("Columbia group");
            myMusic.setPrice(8.00);
            myProduct = myMusic;
 
@@ -78,8 +76,10 @@ public class ProductDB {
         else if (productCode.equalsIgnoreCase("kdl43")) {
             myTV = new TV();
             myTV.setCode(productCode);
-            myTV.setDescription("KDL 43");
+            myTV.setDescription("SONY BRAVIA SMART TV");
+            myTV.setScreenSize(55);
             myTV.setPrice(819.00);
+            myTV.setManufacturer("SONY");
             myProduct = myTV;
         }
         return myProduct;
