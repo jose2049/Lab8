@@ -7,7 +7,8 @@ public class Music extends Product {
     private String Artist;
     private String Label;
 
-
+    //Inherit the values from product and add 2 new fields
+    //Counting up each time an object of type product is created
     public Music(){
         super();
         Artist = "";

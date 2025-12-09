@@ -6,8 +6,8 @@ import java.util.Locale;
 public class TV extends Product {
     private float ScreenSize;
     private String Manufacturer;
-    private static int count = 0;
 
+    //Inherit the values from product and add 2 new fields
     public TV(){
         super();
         ScreenSize = 0;
